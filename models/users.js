@@ -21,7 +21,7 @@ const userSchema = new mongoose.Schema({
     required: true
   },
 
-  hasAnAtmCard: {
+  HasAdminAccess: {
     type: Boolean,
     required: true
   },
@@ -33,8 +33,8 @@ const userSchema = new mongoose.Schema({
 
   role: {
     type: String,
-    enum: ['user', 'admin'],
-    default: 'user'
+    enum: [ 'admin', 'storekeeper', 'salesperson'],
+    default: 'salesperson'
   },
 
 
